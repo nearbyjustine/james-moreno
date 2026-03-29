@@ -1,0 +1,81 @@
+.contact__inner {
+  display: flex;
+  justify-content: center;
+}
+
+.contact__content {
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+}
+
+.contact__sub {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 48px;
+}
+
+.contact__links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact__link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: left;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.contact__link:hover {
+  border-color: var(--text-muted);
+  background: var(--bg-raised);
+}
+
+.contact__icon {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.contact__link span {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__platform {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.contact__handle {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* For email/phone links (no platform label) */
+.contact__link > span:not(:has(.contact__platform)) {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  flex-direction: row;
+}
+
+@media (max-width: 480px) {
+  .contact__link {
+    padding: 14px 16px;
+  }
+}
